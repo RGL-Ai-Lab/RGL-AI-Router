@@ -1,0 +1,22 @@
+{
+  "routes": [
+    {
+      "id": "local-example",
+      "local": true,
+      "max_cost_micro": 0,
+      "capabilities": [
+        "chat"
+      ]
+    },
+    {
+      "id": "cloud-example",
+      "local": false,
+      "max_cost_micro": 6,
+      "capabilities": [
+        "chat"
+      ]
+    }
+  ],
+  "budget_micro": 10,
+  "samples": []
+}
